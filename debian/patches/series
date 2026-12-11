@@ -4,5 +4,3 @@
 0104-configure.ac-Explicitly-require-in-RDA-0.0.3.patch
 0105-configure.ac-Make-RDA-enablement-controllable-via-co.patch
 0106-mate-panel-Makefile.am-Cleanup-WAYLAND_CFLAGS-and-WA.patch
-0203-Wayland-Activate-a-window-when-a-drag-hovers-its-task-button.patch
-0204-Add-org.mate.Panel.Shell-D-Bus-interface.patch

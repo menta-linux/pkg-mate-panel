@@ -6,9 +6,11 @@ Subject: [PATCH 3/6] configure.ac: Report RDA support status in configuration
 
 Signed-off-by: Mike Gabriel <mike.gabriel@das-netzwerkteam.de>
 ---
+diff --git a/configure.ac b/configure.ac
+index 26c55274..ba0a00eb 100644
 --- a/configure.ac
 +++ b/configure.ac
-@@ -388,6 +388,7 @@
+@@ -432,6 +432,7 @@ fi
  
  dnl ---------------------------------------------------------------------------
  dnl - Show summary
@@ -16,8 +18,8 @@ Signed-off-by: Mike Gabriel <mike.gabriel@das-netzwerkteam.de>
  dnl ---------------------------------------------------------------------------
  
  echo "
-@@ -412,6 +413,7 @@
-         Wayland support:               ${have_wayland}
+@@ -457,6 +458,7 @@ echo "
+         Wayland window previews:       ${have_wayland_previews}
          X11 support:                   ${have_x11}
          XRandr support:                ${have_randr}
 +        RDA support:                   ${have_rda}
